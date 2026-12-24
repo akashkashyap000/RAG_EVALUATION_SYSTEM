@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+
+# environment aur cache
+.venv/
+__pycache__/
+*.pyc
+.deepeval/
+
+# abhi publish nahi karna
+versions/v2/
+versions/v3/
+save_experiment.py
+results1_backup.jsonl
+eval_dataset_20.jsonl
